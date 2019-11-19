@@ -20,3 +20,17 @@ Swaps two positions in an array. It swaps the positions in place, but also retur
 array = [0, 1, 2];
 array_swap_positions(array, 0, 2); //array equals [1, 0, 2]
 ```
+
+
+### `array_copy_shallow`
+
+Performs a shallow copy of the array and returns the copied array. You must assign the returned array to a variable for it to work. This is a shallow copy, and does not copy nested levels. If you want to copy nested levels, you array_copy_deep.
+
+**Example**
+
+```
+array_a = [0, 1];
+array_copy = array_copy_shallow(array_a); //array_copy is a new array that holds the values [0, 1]
+array_b = [0, 1, array_a];
+array_copy_b = array_copy_shallow(array_b); //array_copy_b is a new array that holds the values [0, 1, array_a] where array_a is a reference to array_a, and not a copy of array_a
+```
