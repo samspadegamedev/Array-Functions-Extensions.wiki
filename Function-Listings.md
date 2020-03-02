@@ -103,19 +103,6 @@ First deletes the amount of values specified starting at the specified position.
 array = [0, 1, "Hello World"];
 array = array_splice(array, 2, 1, 2, 3, 4, 5); //array_a equals [0, 1, 2, 3, 4, 5];
 ```
-<br>
-<br> 
-
-### `array_splice`
-
-First deletes the amount of values specified starting at the specified position. Then adds in the new values starting at that position.** Note - this will return a new list.**
-
-**Example**
-
-```
-array = [0, 1, "Hello World"];
-array = array_splice(array, 2, 1, 2, 3, 4, 5); //array_a equals [0, 1, 2, 3, 4, 5];
-```
 
 <br>
 <br> 
