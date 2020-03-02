@@ -110,12 +110,39 @@ array = array_splice(array, 2, 1, 2, 3, 4, 5); //array_a equals [0, 1, 2, 3, 4, 
 
 First deletes the amount of values specified starting at the specified position. Then adds in the new values starting at that position.** Note - this will return a new list.**
 
-<br>
-<br> 
-
 **Example**
 
 ```
 array = [0, 1, "Hello World"];
 array = array_splice(array, 2, 1, 2, 3, 4, 5); //array_a equals [0, 1, 2, 3, 4, 5];
+```
+
+<br>
+<br> 
+
+### `array_join`
+
+Combines multiple arrays into one, and returns the new array. **Note - returns a new array. MUST be assigned to be any use.**
+
+**Example**
+
+```
+array_a = [0, 1, 2, 3, 4, 5];
+array_b = [6, 7, 8];
+array_join(array_a, array_b); //array_a equals [0, 1, 2, 3, 4, 5, 6, 7, 8];
+```
+
+<br>
+<br> 
+
+### `array_combine_strings`
+
+Takes an array of strings and returns one string separated by the option string of choice. **Note: must be passed an array of strings or there will be an error.**
+
+**Example**
+
+```
+array = ["Hello World", "Goodbye"];
+string = array_combine_strings(array);  //string equals "Hello WorldGoodbye"
+string = array_combine_strings(array, ", "); //string equals "Hello World, Goodbye"
 ```
